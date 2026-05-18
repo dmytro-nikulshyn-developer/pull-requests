@@ -1,0 +1,1 @@
+This is a second part of feature-18-05-2026 implementation
